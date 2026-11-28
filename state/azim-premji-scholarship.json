@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-11-28T19:34:41.602644+00:00",
- "hash": "920edc91d3875aeffcca09e2d7eff1f3b6e5fe274b4783491bc72e055917e3ca",
+ "checked_at": "2026-11-28T21:14:51.796912+00:00",
+ "hash": "ce55f914b57e3e849eca7a4cb7db3b3ee3da97c0c913f050a5446ddc4eeb0b75",
  "lines": [
   "azimpremjifoundation.org",
   "Performing security verification",
   "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
   "Verification successful. Waiting for azimpremjifoundation.org to respond",
   "Ray ID:",
-  "a61bcf9808716d05",
+  "a61c6253cc5ef48d",
   "Performance and Security by",
   "Cloudflare",
   "Privacy"
