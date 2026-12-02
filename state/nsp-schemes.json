@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T05:33:21.612769+00:00",
+ "checked_at": "2026-12-02T01:10:00.739969+00:00",
  "schemes": {
   "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)": {
    "ministry": "Ministry of Home Affairs",
@@ -139,6 +139,12 @@
    "app_status": "OPEN",
    "app_date": "31-12-2026"
   },
+  "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)": {
+   "ministry": "Department of Empowerment of Persons with Disabilities",
+   "open_from": "01-06-2026",
+   "app_status": "OPEN",
+   "app_date": "31-12-2026"
+  },
   "Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)": {
    "ministry": "Department of Empowerment of Persons with Disabilities",
    "open_from": "25-07-2026",
@@ -148,12 +154,6 @@
   "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)": {
    "ministry": "Department of Empowerment of Persons with Disabilities",
    "open_from": "25-07-2026",
-   "app_status": "OPEN",
-   "app_date": "31-12-2026"
-  },
-  "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)": {
-   "ministry": "Department of Empowerment of Persons with Disabilities",
-   "open_from": "01-06-2026",
    "app_status": "OPEN",
    "app_date": "31-12-2026"
   },
