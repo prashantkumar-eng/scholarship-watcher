@@ -1,17 +1,10 @@
 {
-  "scanned_at": "2026-12-14T04:34:52.872527+00:00",
+  "scanned_at": "2026-12-15T11:00:15.423372+00:00",
   "seed_count": 42,
-  "reachable_seed_count": 25,
+  "reachable_seed_count": 26,
   "detail_count": 35,
-  "opportunity_count": 3,
+  "opportunity_count": 2,
   "opportunities": [
-    {
-      "category": "Internship",
-      "title": "Legal Internship Opportunity for The First Brief by Bharat Collective Foundation [2027 Intake; 750 Positions; Delhi and Allahabad]: Apply Now!",
-      "deadline": "2026-12-25",
-      "url": "https://www.lawctopus.com/legal-internship-opportunity-at-bharat-collective-foundation-2027/",
-      "verification": "Established scholarship source"
-    },
     {
       "category": "Scholarship",
       "title": "NSP : National Scholarship Portal",
