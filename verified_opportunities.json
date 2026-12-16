@@ -1,10 +1,17 @@
 {
-  "scanned_at": "2026-12-16T06:47:55.491533+00:00",
+  "scanned_at": "2026-12-16T21:56:47.603320+00:00",
   "seed_count": 42,
   "reachable_seed_count": 26,
   "detail_count": 36,
-  "opportunity_count": 2,
+  "opportunity_count": 3,
   "opportunities": [
+    {
+      "category": "Internship",
+      "title": "Legal Internship Opportunity at Permanent Court of Arbitration (PCA), Vienna, Austria [July – Sept 2027; Self-Funded]: Apply by March 1",
+      "deadline": "2026-12-16",
+      "url": "https://www.lawctopus.com/pca-vienna-legal-internship-austria-2027/",
+      "verification": "Established scholarship source"
+    },
     {
       "category": "Scholarship",
       "title": "NSP : National Scholarship Portal",
