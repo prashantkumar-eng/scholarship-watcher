@@ -1,11 +1,10 @@
 {
- "checked_at": "2026-12-17T09:13:24.691509+00:00",
- "hash": "f3fe8b7128ca5344168c291b9b9f0afd654840ce4bfb14e0e0114ae92605bb0c",
+ "checked_at": "2026-12-17T17:36:57.513892+00:00",
+ "hash": "e8c6df71d082188818fe5889027b0dd8b34e58b17507a5ce3008adbef5763c8f",
  "lines": [
-  "Need Help ?",
-  "Guidelines for Security Upgrade - TLS 1.2 Browser Compatibility Guide,click here.,",
-  "For support, please",
-  "For detailed steps to change your LOGIN ID & PASSWORD, click here.,",
-  "For steps to change your college or university,"
+  "Error",
+  "This website is too busy serving other requests, please try after some time.",
+  "Click the 'Log In' link to access the store again.",
+  "Log In"
  ]
 }
