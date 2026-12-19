@@ -1,10 +1,17 @@
 {
-  "scanned_at": "2026-12-18T18:19:32.244611+00:00",
+  "scanned_at": "2026-12-19T17:50:29.256059+00:00",
   "seed_count": 42,
   "reachable_seed_count": 26,
   "detail_count": 36,
-  "opportunity_count": 2,
+  "opportunity_count": 3,
   "opportunities": [
+    {
+      "category": "Internship",
+      "title": "NALSA Internship Programme, New Delhi [Feb 2027; 4 Weeks; No Application Fee]: Apply by Dec 31",
+      "deadline": "2026-12-19",
+      "url": "https://www.lawctopus.com/nalsa-internship-programme-new-delhi-february-2027/",
+      "verification": "Established scholarship source"
+    },
     {
       "category": "Scholarship",
       "title": "NSP : National Scholarship Portal",
