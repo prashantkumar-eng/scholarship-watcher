@@ -1,14 +1,14 @@
 {
-  "scanned_at": "2026-12-23T19:44:00.752369+00:00",
+  "scanned_at": "2026-12-24T19:41:48.564749+00:00",
   "seed_count": 42,
   "reachable_seed_count": 26,
-  "detail_count": 37,
+  "detail_count": 36,
   "opportunity_count": 3,
   "opportunities": [
     {
       "category": "Internship",
       "title": "Internships and Small Projects Archives",
-      "deadline": "2026-12-23",
+      "deadline": "2026-12-24",
       "url": "https://www.lawctopus.com/category/opportunities-events/internships-small-projects/",
       "verification": "Established scholarship source"
     },
