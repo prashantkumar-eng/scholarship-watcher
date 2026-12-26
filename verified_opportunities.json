@@ -1,10 +1,24 @@
 {
-  "scanned_at": "2026-12-25T19:28:30.711662+00:00",
+  "scanned_at": "2026-12-26T18:19:07.847302+00:00",
   "seed_count": 42,
   "reachable_seed_count": 26,
-  "detail_count": 36,
-  "opportunity_count": 2,
+  "detail_count": 37,
+  "opportunity_count": 4,
   "opportunities": [
+    {
+      "category": "Internship",
+      "title": "Internship Opportunity at Sandhu Law Offices, Punjab [Offline & Virtual; 1 Month]: Apply by Jan 4",
+      "deadline": "2026-12-26",
+      "url": "https://www.lawctopus.com/internship-opportunity-at-sandhu-law-offices-punjab-offline-virtual-1-month-apply-by-jan-4/",
+      "verification": "Established scholarship source"
+    },
+    {
+      "category": "Internship",
+      "title": "Internships and Small Projects Archives",
+      "deadline": "2026-12-26",
+      "url": "https://www.lawctopus.com/category/opportunities-events/internships-small-projects/",
+      "verification": "Established scholarship source"
+    },
     {
       "category": "Scholarship",
       "title": "NSP : National Scholarship Portal",
