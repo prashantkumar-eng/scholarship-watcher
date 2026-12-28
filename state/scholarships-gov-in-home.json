@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T10:48:46.964260+00:00",
- "hash": "2fe939ce6a5f25306216b1dcf4e8e29b192edc9c0a2324cb94875c2f926b2bd4",
+ "checked_at": "2026-12-28T21:56:55.876891+00:00",
+ "hash": "e4891d5f40c7901f54c0d9f457689245cac5287e7b748e288c9da8da06e3f504",
  "lines": [
   "Academic Year 2026-27",
   "Announcements",
@@ -20,7 +20,7 @@
   "It has been observed in some cases that student’s / parent’s / legal guardian’s face authentication for generation of OTR is getting failed as they (Aadhaar Holder) have locked the biometrics for authentication in their Aadhaar. In such cases students / parents / legal guardians are advised to check their Biometric Lock / Unlock status by using mAadhaar mobile app or My Aadhaar web portal.",
   "Before proceeding for face authentication through NSP OTR app, kindly ensure that the Biometric Lock / Unlock status should be as “Unlocked” for authentication in Aadhaar.",
   "To lock or unlock the Biometric in Aadhaar, please click on the “Lock/Unlock Aadhaar” option on myAdhaar web portal(please refer to the link:",
-  "https://uidai.gov.in/en/contact-support/have-any-question/1012-english-uk/faqs/aadhaar-online-services/aadhaar-lock-unlock.html",
+  "https://myaadhaar.uidai.gov.in/lock-unlock-aadhaar/en",
   "For assistance,",
   "please watch the video",
   "The Portal is open for One Time Registration(OTR) for students.",
