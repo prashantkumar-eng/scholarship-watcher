@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-28T10:51:28.536237+00:00",
- "hash": "4044fdd04319c3a002cfd928ff270e417283acf9750d650d16c17084f1477d5f",
+ "checked_at": "2026-12-29T14:32:04.687023+00:00",
+ "hash": "dd60167d0af4964d5f31c2226010716ee2a4d56da9d20f6fed24713ed4b930a0",
  "lines": [
   "NSP : National Scholarship Portal",
   "Government of India",
@@ -82,7 +82,6 @@
   "Public",
   "Dashboard",
   "Find Institutes",
-  "List of Applicants Processed for Scholarships",
   "Nodal Officers (District-wise",
   "Grievance Registration",
   "CSC Login",
