@@ -1,10 +1,17 @@
 {
-  "scanned_at": "2026-12-30T20:25:40.287409+00:00",
+  "scanned_at": "2026-12-31T20:42:32.474254+00:00",
   "seed_count": 42,
   "reachable_seed_count": 26,
-  "detail_count": 36,
-  "opportunity_count": 2,
+  "detail_count": 34,
+  "opportunity_count": 3,
   "opportunities": [
+    {
+      "category": "Internship",
+      "title": "Internships and Small Projects Archives",
+      "deadline": "2026-12-31",
+      "url": "https://www.lawctopus.com/category/opportunities-events/internships-small-projects/",
+      "verification": "Established scholarship source"
+    },
     {
       "category": "Scholarship",
       "title": "NSP : National Scholarship Portal",
