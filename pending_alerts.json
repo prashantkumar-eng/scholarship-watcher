@@ -1321,5 +1321,12 @@
   "subject": "1 deeply verified current opportunities",
   "text": "OpportunityType\tTitle\tDeadline\tValidLink\tVerification\nInternship\tInternships and Small Projects Archives\t2026-12-31\thttps://www.lawctopus.com/category/opportunities-events/internships-small-projects/\tEstablished scholarship source",
   "html": "<h2>Verified Current Opportunities</h2><p>Each page was opened successfully and its future deadline was confirmed.</p><table border='1' cellpadding='7' cellspacing='0' style='border-collapse:collapse;font-family:Arial,sans-serif;font-size:13px'><tr><th>Type</th><th>Title</th><th>Deadline</th><th>Valid link</th><th>Verification</th></tr><tr><td>Internship</td><td>Internships and Small Projects Archives</td><td>2026-12-31</td><td><a href='https://www.lawctopus.com/category/opportunities-events/internships-small-projects/'>Open</a></td><td>Established scholarship source</td></tr></table>"
+ },
+ {
+  "found_at": "2026-12-31T21:14:45.446094+00:00",
+  "fingerprint": "4c88e09fcb3a7dd5b6aed2998aab8ab595f5dfee3e93bc7c4e8c9666e3d48a6c",
+  "subject": "🆕 RBI Summer Placement: RBI Summer Placement",
+  "text": "ScholarshipTitle\tDeadline\tApplyLink\nRBI Summer Placement\tNot specified\thttps://opportunities.rbi.org.in/scripts/summer.aspx#",
+  "html": "<table border='1' cellpadding='8' cellspacing='0' style='border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px'><tr style='background:#f0f0f0'><th align='left'>ScholarshipTitle</th><th align='left'>Deadline</th><th align='left'>ApplyLink</th></tr><tr><td>RBI Summer Placement</td><td style='white-space:nowrap'>Not specified</td><td><a href=\"https://opportunities.rbi.org.in/scripts/summer.aspx#\">Apply / view details</a></td></tr></table>"
  }
 ]
